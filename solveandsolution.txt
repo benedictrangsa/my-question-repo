@@ -1,3 +1,4 @@
 Sulotion :
 At first clone the repository (git clone then the repository paste.)
 Then cd the repository for directory change.
+when see fatel check the folder folder where you are now.
