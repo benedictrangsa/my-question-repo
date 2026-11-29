@@ -1,2 +1,0 @@
-What the problem?
-Git not a repository,fatel, not add, not commit?

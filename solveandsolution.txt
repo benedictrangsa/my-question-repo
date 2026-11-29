@@ -1,0 +1,3 @@
+Sulotion :
+At first clone the repository (git clone then the repository paste.)
+Then cd the repository for directory change.
